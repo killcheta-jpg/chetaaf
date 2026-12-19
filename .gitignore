@@ -1,0 +1,31 @@
+# Секреты и локальные данные — никогда не коммитить
+.env
+.env.*
+!.env.example
+secrets.env
+/data/
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Виртуальные окружения и кэши
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Сборки
+dist/
+*.zip
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
